@@ -5,6 +5,7 @@ from urllib import parse as url_parse
 import requests
 
 from ..utils.urls import _is_http_url
+from ..parsing.verify_url import check_if_url_is_safe
 from . import discovery
 
 
