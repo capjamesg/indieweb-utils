@@ -7,7 +7,7 @@ def check_if_url_is_safe(url):
     parsed = urlparse(url)
     ip = None
 
-    ip_addr = socket.gethostbyname(hostname)
+    ip_addr = socket.gethostbyname(url.hostname)
     ip = ipaddress.ip_address(ip_addr)
     
     if not ip.is_global:
